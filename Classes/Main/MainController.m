@@ -9,8 +9,6 @@
 #import "MainController.h"
 #import "Tags.h"
 #import "MP4Tags.h"
-#import "VgmdbController.h"
-#import "DisplayController.h"
 #import "FileSystemNode.h"
 #import "NSMutableArray+Stack.h"
 #import "ImageAndTextCell.h"
@@ -20,7 +18,7 @@
 #import "IntPair.h"
 
 #import "CCTColorLabelMenuItemView.h"
-#import "RegexKitLite.h"
+#import "NSString+Regex.h"
 
 #import "iTunes.h"
 
@@ -995,44 +993,19 @@ objectValueForTableColumn:(NSTableColumn *)aTableColumn
 
 #pragma mark - Vgmdb
 
+// VGMDB online lookup is disabled in this build (the htmlcxx HTML parser it
+// depended on is no longer available). The menu items remain wired here so the
+// nib loads cleanly; they now just no-op.
 - (IBAction)search:(id)sender
 {
-	if (vgc == nil){
-		vgc = [[VgmdbController alloc] initWithFiles:[[directoryStack lastObject] children]
-											   table:table];	
-	}else{
-		[vgc reset:[[directoryStack lastObject] children]];	
-	}
-	[NSApp beginSheet: [vgc window]
-	   modalForWindow: self.window
-		modalDelegate: vgc 
-	   didEndSelector: @selector(didEndSheet:returnCode:mainWindow:)
-		  contextInfo: (__bridge void *)(self.window)];
-	[table reloadData];
+	NSBeep();
+	DDLogInfo(@"VGMDB search is disabled in this build.");
 }
 
 - (IBAction)searchWithSubDirectories:(id)sender
 {
-	NSMutableArray *nodes = [[NSMutableArray alloc] init ];
-	for (FileSystemNode *n in [[directoryStack lastObject] children]) {
-		if (n.isDirectory){
-			[nodes addObjectsFromArray:n.children];
-		}
-	}
-	
-	if (vgc == nil){
-		vgc = [[VgmdbController alloc] initWithFiles:nodes
-											   table:table];	
-	}else{
-		[vgc reset:nodes];	
-	}
-	
-	[NSApp beginSheet: [vgc window]
-	   modalForWindow: self.window
-		modalDelegate: vgc 
-	   didEndSelector: @selector(didEndSheet:returnCode:mainWindow:)
-		  contextInfo: (__bridge void *)(self.window)];
-	[table reloadData];
+	NSBeep();
+	DDLogInfo(@"VGMDB search is disabled in this build.");
 }
 
 
@@ -1076,7 +1049,7 @@ objectValueForTableColumn:(NSTableColumn *)aTableColumn
 {
 	NSUInteger row =[table selectedRow];
 	if (row == -1) return false;
-	return [[[[directoryStack lastObject] children] objectAtIndex:row] isDirectory];
+	return [(FileSystemNode *)[[[directoryStack lastObject] children] objectAtIndex:row] isDirectory];
 }
 
 - (IBAction)reopen:(id)sender

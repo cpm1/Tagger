@@ -10,8 +10,6 @@
 #import <Quartz/Quartz.h>
 #import "CCTColorLabelMenuItemView.h"
 
-@class  VgmdbController;
-@class  DisplayController;
 @class  FileSystemNode;
 @class  FileSystemNodeCollection;
 @class  RenamingFilesController;
@@ -55,8 +53,6 @@
 	IBOutlet NSMenuItem *movieMenuItem;
 
 	
-	VgmdbController         *vgc;
-	DisplayController       *ssc;
 	RenamingFilesController *rfc;
 	
 	NSMutableArray *parentNodes;

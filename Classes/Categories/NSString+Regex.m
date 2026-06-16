@@ -11,6 +11,73 @@
 
 @implementation NSString (Regex)
 
+#pragma mark - Regex (NSRegularExpression-backed)
+
+- (BOOL)isMatchedByRegex:(NSString *)pattern
+{
+    NSRegularExpression *re = [NSRegularExpression regularExpressionWithPattern:pattern
+                                                                        options:0
+                                                                          error:NULL];
+    if (!re) return NO;
+    return [re numberOfMatchesInString:self
+                               options:0
+                                 range:NSMakeRange(0, self.length)] > 0;
+}
+
+// Returns the first match's capture groups: index 0 is the whole match,
+// 1..n are the parenthesised groups (unmatched groups become @""). Empty
+// array if there is no match — matching RegexKitLite's behaviour.
+- (NSArray *)captureComponentsMatchedByRegex:(NSString *)pattern
+{
+    NSRegularExpression *re = [NSRegularExpression regularExpressionWithPattern:pattern
+                                                                        options:0
+                                                                          error:NULL];
+    if (!re) return @[];
+    NSTextCheckingResult *m = [re firstMatchInString:self
+                                             options:0
+                                               range:NSMakeRange(0, self.length)];
+    if (!m) return @[];
+    NSMutableArray *caps = [NSMutableArray arrayWithCapacity:m.numberOfRanges];
+    for (NSUInteger i = 0; i < m.numberOfRanges; i++) {
+        NSRange r = [m rangeAtIndex:i];
+        [caps addObject:(r.location == NSNotFound ? @"" : [self substringWithRange:r])];
+    }
+    return caps;
+}
+
+- (NSArray *)componentsSeparatedByRegex:(NSString *)pattern
+{
+    NSRegularExpression *re = [NSRegularExpression regularExpressionWithPattern:pattern
+                                                                        options:0
+                                                                          error:NULL];
+    if (!re) return @[self];
+    NSMutableArray *parts = [NSMutableArray array];
+    __block NSUInteger last = 0;
+    [re enumerateMatchesInString:self
+                         options:0
+                           range:NSMakeRange(0, self.length)
+                      usingBlock:^(NSTextCheckingResult *match, NSMatchingFlags flags, BOOL *stop) {
+        NSRange r = match.range;
+        [parts addObject:[self substringWithRange:NSMakeRange(last, r.location - last)]];
+        last = r.location + r.length;
+    }];
+    [parts addObject:[self substringFromIndex:last]];
+    return parts;
+}
+
+- (NSString *)stringByReplacingOccurrencesOfRegex:(NSString *)pattern
+                                       withString:(NSString *)replacement
+{
+    NSRegularExpression *re = [NSRegularExpression regularExpressionWithPattern:pattern
+                                                                        options:0
+                                                                          error:NULL];
+    if (!re) return self;
+    return [re stringByReplacingMatchesInString:self
+                                        options:0
+                                          range:NSMakeRange(0, self.length)
+                                   withTemplate:replacement];
+}
+
 - (BOOL) hasVaildData
 {
     return (self && [self length] != 0 && ![self isMatchedByRegex:@"^[/,.()~\\\\ -\"'\\[\\] :!@]+$"]);

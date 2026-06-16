@@ -5,7 +5,7 @@
 #import "MPEGTags.h"
 #import "NSNumber+compare.h"
 
-#import "RegexKitLite.h"
+#import "NSString+Regex.h"
 #import "Logging.h"
 LOG_LEVEL(LOG_LEVEL_INFO);
 

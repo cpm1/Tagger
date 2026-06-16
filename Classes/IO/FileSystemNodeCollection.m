@@ -92,8 +92,8 @@ static const NSArray *fieldNames;
 			
 			// Check if the images are equal
 			if ([key isEqualToString:@"cover"]){
-				NSData *imageData = [[tags valueForKey:key]  bitmapDataForType:NSJPEGFileType];
-				if (![imageData isEqualToData:[mine bitmapDataForType:NSJPEGFileType]]){
+				NSData *imageData = [[tags valueForKey:key]  bitmapDataForType:NSBitmapImageFileTypeJPEG];
+				if (![imageData isEqualToData:[mine bitmapDataForType:NSBitmapImageFileTypeJPEG]]){
 					[self setValue:NSMultipleValuesMarker forKey:key];
 				}
 				continue;

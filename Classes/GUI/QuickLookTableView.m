@@ -18,7 +18,7 @@
 {
     NSString* key = [theEvent charactersIgnoringModifiers];
     if([key isEqual:@" "]) {
-        [[NSApp delegate] togglePreviewPanel:self];
+        [(id)[NSApp delegate] togglePreviewPanel:self];
 		return;
 	}
 	

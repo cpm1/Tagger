@@ -237,7 +237,7 @@ using namespace std;
 - (void) setCover:(NSImage*)newValue
 {
 	TAG_SETTER_START(cover);
-    NSData *coverData = [cover bitmapDataForType:NSJPEGFileType];
+    NSData *coverData = [cover bitmapDataForType:NSBitmapImageFileTypeJPEG];
     self.metadata[COVER] =coverData;
 }
 

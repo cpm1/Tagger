@@ -23,12 +23,6 @@
                                     <action selector="orderFrontStandardAboutPanel:" target="-2" id="142"/>
                                 </connections>
                             </menuItem>
-                            <menuItem title="Check for Updates…" id="1618">
-                                <modifierMask key="keyEquivalentModifierMask"/>
-                                <connections>
-                                    <action selector="checkForUpdates:" target="1617" id="1620"/>
-                                </connections>
-                            </menuItem>
                             <menuItem title="Preferences…" keyEquivalent="," id="129">
                                 <connections>
                                     <action selector="openPreferences:" target="494" id="1105"/>
@@ -1841,7 +1835,6 @@
                 <binding destination="572" name="contentArray" keyPath="parentNodes" id="718"/>
             </connections>
         </arrayController>
-        <customObject id="1617" customClass="SUUpdater"/>
         <userDefaultsController representsSharedInstance="YES" id="1379"/>
     </objects>
     <resources>

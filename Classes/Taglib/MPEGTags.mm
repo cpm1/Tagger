@@ -122,6 +122,7 @@ using namespace Fields::MPEG;
 - (void) initCover
 {
 	const ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag();
+	if (!tag) return;
 	ID3v2::FrameList listOfMp3Frames = tag->frameList(Fields::MPEG::COVER);
 	if (!listOfMp3Frames.isEmpty()){
 		ID3v2::AttachedPictureFrame *picture = static_cast<ID3v2::AttachedPictureFrame *>(listOfMp3Frames.front());
@@ -139,6 +140,7 @@ using namespace Fields::MPEG;
 - (NSString*) getFieldWithString:(const char*)field
 {
 	const ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag();
+	if (!tag) return nil;
 	TagLib::ID3v2::FrameList l = tag->frameList(field);
 	return l.isEmpty() ? nil : [[NSString  alloc] initWithTagString:l.front()->toString()];
 }
@@ -149,7 +151,7 @@ using namespace Fields::MPEG;
 {
 	DDLogVerbose(@"%s '%@'", field, newValue);
 	(TagLib::ID3v2::FrameFactory::instance())->setDefaultTextEncoding(TagLib::String::UTF8);
-	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag();	
+	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag(true);
 	tag->removeFrames(field);
 	//  Total tracks on it own does not work without this
 	data->f->mpeg->strip(MPEG::File::ID3v1);
@@ -191,7 +193,7 @@ using namespace Fields::MPEG;
 - (void) removeAllTags
 {
 	data->f->mpeg->strip(MPEG::File::ID3v1);
-	data->f->mpeg->save(MPEG::File::NoTags, true);
+	data->f->mpeg->save(MPEG::File::NoTags, TagLib::File::StripOthers);
 }
 
 - (void) setAlbumArtist:(NSString *)newValue
@@ -289,7 +291,7 @@ using namespace Fields::MPEG;
 {
 	TAG_SETTER_START(comment);
 	(TagLib::ID3v2::FrameFactory::instance())->setDefaultTextEncoding(TagLib::String::UTF8);
-	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag();	
+	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag(true);
 	tag->removeFrames("COMM");
 	if(nil != newValue) {
 		ID3v2::CommentsFrame *frame =  new ID3v2::CommentsFrame();
@@ -320,7 +322,7 @@ using namespace Fields::MPEG;
 {
 	TAG_SETTER_START(cover);
 	
-	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag();
+	ID3v2::Tag *tag = data->f->mpeg->ID3v2Tag(true);
 	tag->removeFrames(Fields::MPEG::COVER);
 	data->f->mpeg->save();
 	if (cover){
@@ -331,7 +333,7 @@ using namespace Fields::MPEG;
 		ID3v2::AttachedPictureFrame::Type type =ID3v2::AttachedPictureFrame::FrontCover;
 		frame->setType(type);
 
-		NSData *imageData = [cover bitmapDataForType:NSJPEGFileType];
+		NSData *imageData = [cover bitmapDataForType:NSBitmapImageFileTypeJPEG];
 		frame->setPicture(ByteVector((const char *)[imageData bytes], (uint)[imageData length]));	
 		
 		tag->addFrame(frame);

@@ -74,6 +74,7 @@ using namespace TagLib;
 - (void) initFields
 {
 	const Tag *t = data->file->tag();
+	if (!t) return;
 	title   = [[NSString  alloc] initWithTagString:t->title()  ];
 	artist  = [[NSString  alloc] initWithTagString:t->artist() ];
 	album   = [[NSString  alloc] initWithTagString:t->album()  ];
@@ -92,11 +93,12 @@ using namespace TagLib;
 {
     assert(data);
     if (!data->file->isValid()) return;
-	length     = [NSNumber numberWithInt: data->file->audioProperties()->length()];
-	sampleRate = [NSNumber numberWithInt: data->file->audioProperties()->sampleRate()];
-	bitrate    = [NSNumber numberWithInt: data->file->audioProperties()->bitrate()];
-	channels   = [NSNumber numberWithInt: data->file->audioProperties()->channels()];
-    
+    const AudioProperties *props = data->file->audioProperties();
+    if (!props) return;
+	length     = [NSNumber numberWithInt: props->length()];
+	sampleRate = [NSNumber numberWithInt: props->sampleRate()];
+	bitrate    = [NSNumber numberWithInt: props->bitrate()];
+	channels   = [NSNumber numberWithInt: props->channels()];
 }
 
 - (void)dealloc
@@ -138,7 +140,7 @@ if ([field isEqualTo:newText]) return;                           \
 DDLogInfo(@"Setting "#field" from %@ to %@",field, newText);     \
 field = newText;                                                 \
 Tag * const t = data->file->tag();                               \
-t->saveFunction (field ? [ field tagLibString] : String::null ); \
+t->saveFunction (field ? [ field tagLibString] : String() ); \
 bool b =data->file->save();                                      \
 DDLogInfo(@"res:%d "#field":%s", b, t->field().toCString() );
 

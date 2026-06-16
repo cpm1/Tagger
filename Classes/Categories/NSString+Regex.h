@@ -6,9 +6,17 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "RegexKitLite.h"
 
 @interface NSString (Regex)
+
+// NSRegularExpression-backed replacements for the handful of RegexKitLite
+// selectors this project relies on (RegexKitLite was non-ARC and used removed
+// ICU symbols). Semantics match RegexKitLite for the patterns used here.
+- (BOOL)isMatchedByRegex:(NSString *)pattern;
+- (NSArray *)captureComponentsMatchedByRegex:(NSString *)pattern;
+- (NSArray *)componentsSeparatedByRegex:(NSString *)pattern;
+- (NSString *)stringByReplacingOccurrencesOfRegex:(NSString *)pattern
+                                       withString:(NSString *)replacement;
 
 - (BOOL) hasVaildData;
 

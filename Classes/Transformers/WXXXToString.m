@@ -7,7 +7,7 @@
 //
 
 #import "WXXXToString.h"
-#import "RegexKitLite.h"
+#import "NSString+Regex.h"
 
 @implementation WXXXToString
 

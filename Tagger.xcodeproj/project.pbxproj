@@ -6,32 +6,6 @@
 	objectVersion = 46;
 	objects = {
 
-/* Begin PBXAggregateTarget section */
-		9273E64013D6166C002BA3A0 /* Documentation */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 9273E64313D6166C002BA3A0 /* Build configuration list for PBXAggregateTarget "Documentation" */;
-			buildPhases = (
-				9273E64513D61678002BA3A0 /* Run Script */,
-			);
-			dependencies = (
-			);
-			name = Documentation;
-			productName = Documentation;
-		};
-		9293B85114AF8E55006D96E7 /* Sparkle */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 9293B85214AF8E55006D96E7 /* Build configuration list for PBXAggregateTarget "Sparkle" */;
-			buildPhases = (
-				9293B85514AF8E5A006D96E7 /* ShellScript */,
-			);
-			dependencies = (
-				92963248197749E60098515B /* PBXTargetDependency */,
-			);
-			name = Sparkle;
-			productName = Sparkle;
-		};
-/* End PBXAggregateTarget section */
-
 /* Begin PBXBuildFile section */
 		9202AEDC14BE7FCE00B24CE6 /* Tagger Help in Resources */ = {isa = PBXBuildFile; fileRef = 9202AEDB14BE7FCE00B24CE6 /* Tagger Help */; };
 		920660E113C89845003A3803 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 920660A413C89845003A3803 /* main.m */; };
@@ -39,40 +13,15 @@
 		921FBBEE140C68AF00D1CBE8 /* ArrayDefaultsPreferencesView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 921FBBED140C68AF00D1CBE8 /* ArrayDefaultsPreferencesView.xib */; };
 		922D866713F4E4EE0016B811 /* Tagger.icns in Resources */ = {isa = PBXBuildFile; fileRef = 922D866613F4E4EE0016B811 /* Tagger.icns */; };
 		922E35D713C89BF3003C5913 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 922E35D613C89BF3003C5913 /* Cocoa.framework */; };
-		923926EE15CF078100135F07 /* libhtmlcxx.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 923926EB15CF076D00135F07 /* libhtmlcxx.3.dylib */; };
-		923926F115CF086300135F07 /* libhtmlcxx.3.dylib in CopyFiles */ = {isa = PBXBuildFile; fileRef = 923926EB15CF076D00135F07 /* libhtmlcxx.3.dylib */; };
-		9239270415CF0E3100135F07 /* libhtmlcxx.3.dylib in CopyFiles */ = {isa = PBXBuildFile; fileRef = 923926EB15CF076D00135F07 /* libhtmlcxx.3.dylib */; };
-		9239270515CF0F8400135F07 /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9252929715C359C300C8CD9E /* SenTestingKit.framework */; };
 		9239573013F43EB100A80074 /* CCTColorLabelMenuItemView.m in Sources */ = {isa = PBXBuildFile; fileRef = 9239572F13F43EB100A80074 /* CCTColorLabelMenuItemView.m */; settings = {COMPILER_FLAGS = "-w"; }; };
 		923B846413F4B7A800524BFA /* BHFinderLabelColours.m in Sources */ = {isa = PBXBuildFile; fileRef = 923B846313F4B7A800524BFA /* BHFinderLabelColours.m */; };
 		924C34C91821F1D5004C70B7 /* WXXXToString.m in Sources */ = {isa = PBXBuildFile; fileRef = 924C34C81821F1D5004C70B7 /* WXXXToString.m */; };
-		924ED36E15E1303D000C504F /* Vgmdb_10_disks.mm in Sources */ = {isa = PBXBuildFile; fileRef = 924ED36D15E1303D000C504F /* Vgmdb_10_disks.mm */; };
-		925292A415C359C300C8CD9E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 925292A215C359C300C8CD9E /* InfoPlist.strings */; };
-		925292A715C359C300C8CD9E /* VgmdbTests.mm in Sources */ = {isa = PBXBuildFile; fileRef = 925292A615C359C300C8CD9E /* VgmdbTests.mm */; };
-		925292AD15C359EA00C8CD9E /* Vgmdb.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92A96F2C15BCD2DC004A320E /* Vgmdb.mm */; };
-		925292B115C35C8900C8CD9E /* PSDDFormatter.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6ED8A13F313230045679E /* PSDDFormatter.m */; };
-		925292B315C35CAB00C8CD9E /* DDAbstractDatabaseLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD113DA087D00244796 /* DDAbstractDatabaseLogger.m */; };
-		925292B515C35CAB00C8CD9E /* DDASLLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD313DA087D00244796 /* DDASLLogger.m */; };
-		925292B715C35CAB00C8CD9E /* DDFileLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD513DA087D00244796 /* DDFileLogger.m */; };
-		925292B915C35CAB00C8CD9E /* DDLog.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD713DA087D00244796 /* DDLog.m */; };
-		925292BB15C35CAB00C8CD9E /* DDTTYLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD913DA087D00244796 /* DDTTYLogger.m */; };
-		9254006713F0A82C0020C912 /* libtag.1.dylib in CopyFiles */ = {isa = PBXBuildFile; fileRef = 920660B913C89845003A3803 /* libtag.1.dylib */; };
 		9254094915C367330074A280 /* NSString+Tag.mm in Sources */ = {isa = PBXBuildFile; fileRef = 9254094815C367330074A280 /* NSString+Tag.mm */; };
-		9254094A15C36BFB0074A280 /* NSString+Convert.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92E6ED7813F313230045679E /* NSString+Convert.mm */; };
-		9254094B15C36CC00074A280 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 922E35D613C89BF3003C5913 /* Cocoa.framework */; };
 		9264488A13D773CE0035E693 /* arrowLeftBlack16.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 9264488813D773CE0035E693 /* arrowLeftBlack16.tiff */; };
 		9264488B13D773CE0035E693 /* arrowRightBlack16.tiff in Resources */ = {isa = PBXBuildFile; fileRef = 9264488913D773CE0035E693 /* arrowRightBlack16.tiff */; };
 		928411AF13EB853600A92F3F /* defaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 928411AE13EB853600A92F3F /* defaults.plist */; };
-		9289122815CF195500FBE113 /* hcxselect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9289122515CF195500FBE113 /* hcxselect.cpp */; settings = {COMPILER_FLAGS = "-w"; }; };
-		9289122A15CF198600FBE113 /* hcxselect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9289122515CF195500FBE113 /* hcxselect.cpp */; settings = {COMPILER_FLAGS = "-w"; }; };
-		928F20C81944023F0058366D /* xcode-git-version.sh in Resources */ = {isa = PBXBuildFile; fileRef = 928F20C71944023F0058366D /* xcode-git-version.sh */; };
 		928F20CF19440C7D0058366D /* CLIColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 928F20CB19440C7D0058366D /* CLIColor.m */; };
 		928F20D019440C7D0058366D /* DDASLLogCapture.m in Sources */ = {isa = PBXBuildFile; fileRef = 928F20CD19440C7D0058366D /* DDASLLogCapture.m */; };
-		928F20D219440EDB0058366D /* libtag.1.14.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 927058FC1942A02600CD322F /* libtag.1.14.0.dylib */; };
-		9293B84814AF7C7B006D96E7 /* Sparkle.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9293B84614AF7C71006D96E7 /* Sparkle.framework */; };
-		9293B84914AF7CA2006D96E7 /* Sparkle.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9293B84614AF7C71006D96E7 /* Sparkle.framework */; };
-		9293B84B14AF7DFA006D96E7 /* dsa_pub.pem in Resources */ = {isa = PBXBuildFile; fileRef = 9293B84A14AF7DFA006D96E7 /* dsa_pub.pem */; };
-		9293B84E14AF870D006D96E7 /* config.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 9293B84D14AF870D006D96E7 /* config.yaml */; };
 		929A4ACE13DA027C00244796 /* Changelog.md in Resources */ = {isa = PBXBuildFile; fileRef = 929A4ACD13DA027C00244796 /* Changelog.md */; };
 		929A4ADA13DA087D00244796 /* DDAbstractDatabaseLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD113DA087D00244796 /* DDAbstractDatabaseLogger.m */; };
 		929A4ADB13DA087D00244796 /* DDASLLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD313DA087D00244796 /* DDASLLogger.m */; };
@@ -80,22 +29,16 @@
 		929A4ADD13DA087D00244796 /* DDLog.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD713DA087D00244796 /* DDLog.m */; };
 		929A4ADE13DA087D00244796 /* DDTTYLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 929A4AD913DA087D00244796 /* DDTTYLogger.m */; };
 		929F152913F1E5F60021F9FD /* BHDraggableImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 929F152813F1E5F60021F9FD /* BHDraggableImageView.m */; };
-		92A41DE915D82097006D89C5 /* libiconv.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 92A41DE815D82097006D89C5 /* libiconv.dylib */; };
 		92A6808813EC7B130067DD5F /* MASPreferencesWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 92A6808513EC7B130067DD5F /* MASPreferencesWindow.xib */; };
 		92A6808913EC7B130067DD5F /* MASPreferencesWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 92A6808713EC7B130067DD5F /* MASPreferencesWindowController.m */; };
 		92A80D01194376F3001AD4B1 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 92A80D00194376F3001AD4B1 /* AVFoundation.framework */; };
-		92A96F2D15BCD2DC004A320E /* Vgmdb.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92A96F2C15BCD2DC004A320E /* Vgmdb.mm */; };
-		92B615D515C5EFEB002E048B /* RegexKitLite.m in Sources */ = {isa = PBXBuildFile; fileRef = 92F16DB014041AC10031E4B4 /* RegexKitLite.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc -w"; }; };
 		92C4466413E0BF830038F817 /* BWHyperlinkTitleButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 92C4466113E0BF830038F817 /* BWHyperlinkTitleButton.m */; };
 		92C4466513E0BF830038F817 /* BWHyperlinkButtonCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 92C4466313E0BF830038F817 /* BWHyperlinkButtonCell.m */; };
 		92C85E6615DAFFA300436FAD /* libiconv.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 92A41DE815D82097006D89C5 /* libiconv.dylib */; };
-		92D2C4D715D05B7100FF5E96 /* RegexKitLite.m in Sources */ = {isa = PBXBuildFile; fileRef = 92F16DB014041AC10031E4B4 /* RegexKitLite.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc -w"; }; };
 		92D30AC31405B1B600677B70 /* IntPair.m in Sources */ = {isa = PBXBuildFile; fileRef = 92D30AC21405B1B600677B70 /* IntPair.m */; };
-		92D329981944CB73000D7AAE /* libtag.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 920660B913C89845003A3803 /* libtag.1.dylib */; };
 		92DBDEAD14AAB99A009434DB /* fields.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92DBDEAC14AAB99A009434DB /* fields.mm */; };
 		92DECF1214ABFBAC00A956E8 /* Credits.html in Resources */ = {isa = PBXBuildFile; fileRef = 92DECF1114ABFBAC00A956E8 /* Credits.html */; };
 		92E101F815CDB7FB00882A07 /* NSString+Regex.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E101F715CDB7FB00882A07 /* NSString+Regex.m */; };
-		92E101F915CDB7FB00882A07 /* NSString+Regex.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E101F715CDB7FB00882A07 /* NSString+Regex.m */; };
 		92E6EDB713F313230045679E /* NSAttributedString+Hyperlink.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6ED7013F313230045679E /* NSAttributedString+Hyperlink.m */; };
 		92E6EDB813F313230045679E /* NSImage+bitmapData.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6ED7213F313230045679E /* NSImage+bitmapData.m */; };
 		92E6EDB913F313230045679E /* NSMutableArray+Stack.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6ED7413F313230045679E /* NSMutableArray+Stack.m */; };
@@ -122,56 +65,19 @@
 		92E6EDD013F313230045679E /* MPEGTags.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDA513F313230045679E /* MPEGTags.mm */; };
 		92E6EDD113F313230045679E /* Tags.mm in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDA813F313230045679E /* Tags.mm */; };
 		92E6EDD213F313230045679E /* NumberToTimeTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDAC13F313230045679E /* NumberToTimeTransformer.m */; };
-		92E6EDD313F313230045679E /* DisplayController.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDAF13F313230045679E /* DisplayController.m */; };
-		92E6EDD413F313230045679E /* Utility.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDB113F313230045679E /* Utility.m */; };
-		92E6EDD513F313230045679E /* Vgmdb.rb in Resources */ = {isa = PBXBuildFile; fileRef = 92E6EDB213F313230045679E /* Vgmdb.rb */; };
-		92E6EDD613F313230045679E /* VgmdbController.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EDB413F313230045679E /* VgmdbController.m */; };
-		92E6EDD713F313230045679E /* VgmdbDisplay.xib in Resources */ = {isa = PBXBuildFile; fileRef = 92E6EDB513F313230045679E /* VgmdbDisplay.xib */; };
-		92E6EDD813F313230045679E /* VgmdbSearch.xib in Resources */ = {isa = PBXBuildFile; fileRef = 92E6EDB613F313230045679E /* VgmdbSearch.xib */; };
 		92E6EDDF13F314260045679E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 92E6EDDD13F314260045679E /* InfoPlist.strings */; };
 		92E6EDE413F320540045679E /* ScriptingBridge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 92E6EDE313F320540045679E /* ScriptingBridge.framework */; };
 		92E6EDF713F32B3C0045679E /* Quartz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 92E6EDF613F32B3C0045679E /* Quartz.framework */; };
 		92E6EE3213F35FD50045679E /* QuickLookTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 92E6EE3113F35FD50045679E /* QuickLookTableView.m */; };
-		92F16DB314041D8B0031E4B4 /* libicucore.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 92F16DB214041D8B0031E4B4 /* libicucore.dylib */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		925CC63D15C37DA700820B4F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 925CE81413C3BD6D009D6D94 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 925CE81C13C3BD6D009D6D94;
-			remoteInfo = Tagger;
-		};
-		92963247197749E60098515B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 925CE81413C3BD6D009D6D94 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 925CE81C13C3BD6D009D6D94;
-			remoteInfo = Tagger;
-		};
-/* End PBXContainerItemProxy section */
-
 /* Begin PBXCopyFilesBuildPhase section */
-		9239270215CF0E1400135F07 /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				9239270415CF0E3100135F07 /* libhtmlcxx.3.dylib in CopyFiles */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		9254006613F0A80C0020C912 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				923926F115CF086300135F07 /* libhtmlcxx.3.dylib in CopyFiles */,
-				9254006713F0A82C0020C912 /* libtag.1.dylib in CopyFiles */,
-				9293B84914AF7CA2006D96E7 /* Sparkle.framework in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -180,7 +86,6 @@
 /* Begin PBXFileReference section */
 		9202AEDB14BE7FCE00B24CE6 /* Tagger Help */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Tagger Help"; sourceTree = "<group>"; };
 		920660A413C89845003A3803 /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		920660B913C89845003A3803 /* libtag.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libtag.1.dylib; path = ../Frameworks/libtag.1.dylib; sourceTree = "<group>"; };
 		920660BB13C89845003A3803 /* Tagger-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "Tagger-Info.plist"; path = "../Other Sources/Tagger-Info.plist"; sourceTree = "<group>"; };
 		920660BC13C89845003A3803 /* VGTagger-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "VGTagger-Prefix.pch"; sourceTree = "<group>"; };
 		921FBBE6140C641000D1CBE8 /* ArrayDefaultsPreferencesViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ArrayDefaultsPreferencesViewController.h; sourceTree = "<group>"; };
@@ -192,7 +97,6 @@
 		922D866613F4E4EE0016B811 /* Tagger.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = Tagger.icns; path = ../Tagger.icns; sourceTree = "<group>"; };
 		922D866813F4E54B0016B811 /* Tagger.svg */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Tagger.svg; sourceTree = "<group>"; };
 		922E35D613C89BF3003C5913 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
-		923926EB15CF076D00135F07 /* libhtmlcxx.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libhtmlcxx.3.dylib; path = Frameworks/libhtmlcxx.3.dylib; sourceTree = "<group>"; };
 		9239572E13F43EB100A80074 /* CCTColorLabelMenuItemView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CCTColorLabelMenuItemView.h; sourceTree = "<group>"; };
 		9239572F13F43EB100A80074 /* CCTColorLabelMenuItemView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CCTColorLabelMenuItemView.m; sourceTree = "<group>"; };
 		923B846213F4B7A800524BFA /* BHFinderLabelColours.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BHFinderLabelColours.h; sourceTree = "<group>"; };
@@ -201,7 +105,6 @@
 		924C34C81821F1D5004C70B7 /* WXXXToString.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WXXXToString.m; sourceTree = "<group>"; };
 		924ED36D15E1303D000C504F /* Vgmdb_10_disks.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = Vgmdb_10_disks.mm; sourceTree = "<group>"; };
 		9252929515C359C300C8CD9E /* VgmdbTests.octest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VgmdbTests.octest; sourceTree = BUILT_PRODUCTS_DIR; };
-		9252929715C359C300C8CD9E /* SenTestingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SenTestingKit.framework; path = Library/Frameworks/SenTestingKit.framework; sourceTree = DEVELOPER_DIR; };
 		9252929915C359C300C8CD9E /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
 		9252929C15C359C300C8CD9E /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
 		9252929D15C359C300C8CD9E /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
@@ -213,11 +116,9 @@
 		9254094715C367330074A280 /* NSString+Tag.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+Tag.h"; sourceTree = "<group>"; };
 		9254094815C367330074A280 /* NSString+Tag.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = "NSString+Tag.mm"; sourceTree = "<group>"; };
 		9254095015C3702A0074A280 /* Vgmdb+private.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "Vgmdb+private.h"; sourceTree = "<group>"; };
-		92557923160E4E020085F139 /* fix_libraries_paths.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = fix_libraries_paths.sh; sourceTree = "<group>"; };
 		925CE81D13C3BD6D009D6D94 /* Tagger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tagger.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9264488813D773CE0035E693 /* arrowLeftBlack16.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = arrowLeftBlack16.tiff; sourceTree = "<group>"; };
 		9264488913D773CE0035E693 /* arrowRightBlack16.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = arrowRightBlack16.tiff; sourceTree = "<group>"; };
-		927058FC1942A02600CD322F /* libtag.1.14.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libtag.1.14.0.dylib; path = ../../../../usr/local/Cellar/taglib/1.9.1/lib/libtag.1.14.0.dylib; sourceTree = "<group>"; };
 		927883BF13E06E5000063D28 /* Readme.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Readme.md; sourceTree = "<group>"; };
 		927883C013E06EED00063D28 /* Todo.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Todo.md; sourceTree = "<group>"; };
 		928411AE13EB853600A92F3F /* defaults.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = defaults.plist; sourceTree = "<group>"; };
@@ -225,16 +126,11 @@
 		9289122515CF195500FBE113 /* hcxselect.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = hcxselect.cpp; sourceTree = "<group>"; };
 		9289122615CF195500FBE113 /* hcxselect.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hcxselect.h; sourceTree = "<group>"; };
 		9289122715CF195500FBE113 /* lexer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lexer.h; sourceTree = "<group>"; };
-		928F20C71944023F0058366D /* xcode-git-version.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = "xcode-git-version.sh"; sourceTree = "<group>"; };
 		928F20CA19440C7D0058366D /* CLIColor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CLIColor.h; sourceTree = "<group>"; };
 		928F20CB19440C7D0058366D /* CLIColor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CLIColor.m; sourceTree = "<group>"; };
 		928F20CC19440C7D0058366D /* DDASLLogCapture.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DDASLLogCapture.h; sourceTree = "<group>"; };
 		928F20CD19440C7D0058366D /* DDASLLogCapture.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DDASLLogCapture.m; sourceTree = "<group>"; };
 		928F20CE19440C7D0058366D /* DDLog+LOGV.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DDLog+LOGV.h"; sourceTree = "<group>"; };
-		9293B84614AF7C71006D96E7 /* Sparkle.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Sparkle.framework; sourceTree = "<group>"; };
-		9293B84A14AF7DFA006D96E7 /* dsa_pub.pem */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = dsa_pub.pem; sourceTree = "<group>"; };
-		9293B84D14AF870D006D96E7 /* config.yaml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = config.yaml; sourceTree = "<group>"; };
-		9293B84F14AF88DC006D96E7 /* appcast_automation.rb */ = {isa = PBXFileReference; lastKnownFileType = text.script.ruby; path = appcast_automation.rb; sourceTree = "<group>"; };
 		929A4ACD13DA027C00244796 /* Changelog.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Changelog.md; sourceTree = "<group>"; };
 		929A4AD013DA087D00244796 /* DDAbstractDatabaseLogger.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DDAbstractDatabaseLogger.h; sourceTree = "<group>"; };
 		929A4AD113DA087D00244796 /* DDAbstractDatabaseLogger.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DDAbstractDatabaseLogger.m; sourceTree = "<group>"; };
@@ -258,7 +154,6 @@
 		92A96F2C15BCD2DC004A320E /* Vgmdb.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = Vgmdb.mm; sourceTree = "<group>"; };
 		92A96F2E15BCD82B004A320E /* VgmdbStruct.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VgmdbStruct.h; sourceTree = "<group>"; };
 		92A96F3115BCDD73004A320E /* hcxselect.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hcxselect.h; sourceTree = "<group>"; };
-		92A96F3215BCEB25004A320E /* libhtmlcxx.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libhtmlcxx.3.dylib; path = /usr/local/Cellar/htmlcxx/0.84/lib/libhtmlcxx.3.dylib; sourceTree = "<absolute>"; };
 		92C4466013E0BF830038F817 /* BWHyperlinkTitleButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BWHyperlinkTitleButton.h; sourceTree = "<group>"; };
 		92C4466113E0BF830038F817 /* BWHyperlinkTitleButton.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BWHyperlinkTitleButton.m; sourceTree = "<group>"; };
 		92C4466213E0BF830038F817 /* BWHyperlinkButtonCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BWHyperlinkButtonCell.h; sourceTree = "<group>"; };
@@ -338,35 +233,18 @@
 		92E6EE3113F35FD50045679E /* QuickLookTableView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QuickLookTableView.m; sourceTree = "<group>"; };
 		92F16DAF14041AC10031E4B4 /* RegexKitLite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RegexKitLite.h; sourceTree = "<group>"; };
 		92F16DB014041AC10031E4B4 /* RegexKitLite.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RegexKitLite.m; sourceTree = "<group>"; };
-		92F16DB214041D8B0031E4B4 /* libicucore.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libicucore.dylib; path = usr/lib/libicucore.dylib; sourceTree = SDKROOT; };
-		92F2C1E515BC75DF00AF9D78 /* libhcxselect.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libhcxselect.a; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		9252929115C359C300C8CD9E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				92A41DE915D82097006D89C5 /* libiconv.dylib in Frameworks */,
-				928F20D219440EDB0058366D /* libtag.1.14.0.dylib in Frameworks */,
-				9239270515CF0F8400135F07 /* SenTestingKit.framework in Frameworks */,
-				9254094B15C36CC00074A280 /* Cocoa.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		925CE81A13C3BD6D009D6D94 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				92D329981944CB73000D7AAE /* libtag.1.dylib in Frameworks */,
 				92A80D01194376F3001AD4B1 /* AVFoundation.framework in Frameworks */,
 				92C85E6615DAFFA300436FAD /* libiconv.dylib in Frameworks */,
-				923926EE15CF078100135F07 /* libhtmlcxx.3.dylib in Frameworks */,
-				92F16DB314041D8B0031E4B4 /* libicucore.dylib in Frameworks */,
 				92E6EDF713F32B3C0045679E /* Quartz.framework in Frameworks */,
 				92E6EDE413F320540045679E /* ScriptingBridge.framework in Frameworks */,
 				922E35D713C89BF3003C5913 /* Cocoa.framework in Frameworks */,
-				9293B84814AF7C7B006D96E7 /* Sparkle.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -376,7 +254,6 @@
 		920660B813C89845003A3803 /* Linked Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				92F16DB214041D8B0031E4B4 /* libicucore.dylib */,
 				92E6EDF613F32B3C0045679E /* Quartz.framework */,
 				92E6EDE313F320540045679E /* ScriptingBridge.framework */,
 				922E35D613C89BF3003C5913 /* Cocoa.framework */,
@@ -396,9 +273,6 @@
 				929A4ACF13DA087D00244796 /* Lumberjack */,
 				92A6808313EC7B130067DD5F /* MASPreferences */,
 				92F16DAE14041A780031E4B4 /* RegexKitLite */,
-				9293B84F14AF88DC006D96E7 /* appcast_automation.rb */,
-				92557923160E4E020085F139 /* fix_libraries_paths.sh */,
-				928F20C71944023F0058366D /* xcode-git-version.sh */,
 			);
 			path = "Other Sources";
 			sourceTree = "<group>";
@@ -408,8 +282,6 @@
 			children = (
 				920660BB13C89845003A3803 /* Tagger-Info.plist */,
 				928411AE13EB853600A92F3F /* defaults.plist */,
-				9293B84D14AF870D006D96E7 /* config.yaml */,
-				9293B84A14AF7DFA006D96E7 /* dsa_pub.pem */,
 				92DECF1114ABFBAC00A956E8 /* Credits.html */,
 				9202AEDB14BE7FCE00B24CE6 /* Tagger Help */,
 				9264488713D773CE0035E693 /* Images */,
@@ -432,10 +304,7 @@
 			isa = PBXGroup;
 			children = (
 				92A80D00194376F3001AD4B1 /* AVFoundation.framework */,
-				927058FC1942A02600CD322F /* libtag.1.14.0.dylib */,
 				92A41DE815D82097006D89C5 /* libiconv.dylib */,
-				923926EB15CF076D00135F07 /* libhtmlcxx.3.dylib */,
-				9252929715C359C300C8CD9E /* SenTestingKit.framework */,
 				9252929915C359C300C8CD9E /* Cocoa.framework */,
 				9252929B15C359C300C8CD9E /* Other Frameworks */,
 			);
@@ -475,10 +344,6 @@
 		9254006513F0A52F0020C912 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				92A96F3215BCEB25004A320E /* libhtmlcxx.3.dylib */,
-				92F2C1E515BC75DF00AF9D78 /* libhcxselect.a */,
-				9293B84614AF7C71006D96E7 /* Sparkle.framework */,
-				920660B913C89845003A3803 /* libtag.1.dylib */,
 			);
 			name = Frameworks;
 			path = ../Frameworks;
@@ -803,26 +668,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9252929415C359C300C8CD9E /* VgmdbTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 925292AB15C359C300C8CD9E /* Build configuration list for PBXNativeTarget "VgmdbTests" */;
-			buildPhases = (
-				9252929015C359C300C8CD9E /* Sources */,
-				9252929115C359C300C8CD9E /* Frameworks */,
-				9252929215C359C300C8CD9E /* Resources */,
-				9239270215CF0E1400135F07 /* CopyFiles */,
-				9252929315C359C300C8CD9E /* ShellScript */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				925CC63E15C37DA700820B4F /* PBXTargetDependency */,
-			);
-			name = VgmdbTests;
-			productName = VgmdbTests;
-			productReference = 9252929515C359C300C8CD9E /* VgmdbTests.octest */;
-			productType = "com.apple.product-type.bundle";
-		};
 		925CE81C13C3BD6D009D6D94 /* Tagger */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 925CE83B13C3BD6D009D6D94 /* Build configuration list for PBXNativeTarget "Tagger" */;
@@ -831,8 +676,6 @@
 				925CE81A13C3BD6D009D6D94 /* Frameworks */,
 				925CE81B13C3BD6D009D6D94 /* Resources */,
 				9254006613F0A80C0020C912 /* CopyFiles */,
-				92557924160E4E5A0085F139 /* ShellScript */,
-				928F20C6194401F90058366D /* ShellScript */,
 			);
 			buildRules = (
 			);
@@ -868,22 +711,11 @@
 			projectRoot = "";
 			targets = (
 				925CE81C13C3BD6D009D6D94 /* Tagger */,
-				9273E64013D6166C002BA3A0 /* Documentation */,
-				9293B85114AF8E55006D96E7 /* Sparkle */,
-				9252929415C359C300C8CD9E /* VgmdbTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		9252929215C359C300C8CD9E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				925292A415C359C300C8CD9E /* InfoPlist.strings in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		925CE81B13C3BD6D009D6D94 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -893,123 +725,26 @@
 				929A4ACE13DA027C00244796 /* Changelog.md in Resources */,
 				928411AF13EB853600A92F3F /* defaults.plist in Resources */,
 				92A6808813EC7B130067DD5F /* MASPreferencesWindow.xib in Resources */,
-				928F20C81944023F0058366D /* xcode-git-version.sh in Resources */,
 				92E6EDC413F313230045679E /* MainMenu.xib in Resources */,
 				92E6EDC613F313230045679E /* AdvancedPreferencesView.xib in Resources */,
 				92E6EDC813F313230045679E /* CoverView.xib in Resources */,
 				92E6EDCA13F313230045679E /* GeneralPreferencesView.xib in Resources */,
 				92E6EDCC13F313230045679E /* RenameDisplay.xib in Resources */,
-				92E6EDD513F313230045679E /* Vgmdb.rb in Resources */,
-				92E6EDD713F313230045679E /* VgmdbDisplay.xib in Resources */,
-				92E6EDD813F313230045679E /* VgmdbSearch.xib in Resources */,
 				92E6EDDF13F314260045679E /* InfoPlist.strings in Resources */,
 				922D866713F4E4EE0016B811 /* Tagger.icns in Resources */,
 				921FBBEE140C68AF00D1CBE8 /* ArrayDefaultsPreferencesView.xib in Resources */,
 				92DECF1214ABFBAC00A956E8 /* Credits.html in Resources */,
-				9293B84B14AF7DFA006D96E7 /* dsa_pub.pem in Resources */,
-				9293B84E14AF870D006D96E7 /* config.yaml in Resources */,
 				9202AEDC14BE7FCE00B24CE6 /* Tagger Help in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		9252929315C359C300C8CD9E /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "# Run the unit tests in this test bundle.\n\"${SYSTEM_DEVELOPER_DIR}/Tools/RunUnitTests\"\n";
-		};
-		92557924160E4E5A0085F139 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"$PROJECT_DIR/Other Sources/fix_libraries_paths.sh\"";
-			showEnvVarsInLog = 0;
-		};
-		9273E64513D61678002BA3A0 /* Run Script */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "Run Script";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "/usr/local/bin/appledoc          \\\n--project-name Tagger            \\\n--project-company \"Bilal\"        \\\n--company-id bilal               \\\n--exit-threshold 2               \\\n--output ~/Desktop/log/          \\\n--logformat xcode                \\\n--ignore .m                      \\\n--ignore .mm                     \\\n--ignore .rb                     \\\n--keep-undocumented-members      \\\n\"$PROJECT_DIR\"/Classes";
-		};
-		928F20C6194401F90058366D /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"$PROJECT_DIR/Other Sources/xcode-git-version.sh\"";
-		};
-		9293B85514AF8E5A006D96E7 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "export LANG=en_GB.UTF-8\nexport LANGUAGE=en_GB.UTF-8\nexport LC_ALL=en_GB.UTF-8\n\"$PROJECT_DIR/Other Sources/appcast_automation.rb\"";
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		9252929015C359C300C8CD9E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				92B615D515C5EFEB002E048B /* RegexKitLite.m in Sources */,
-				925292B315C35CAB00C8CD9E /* DDAbstractDatabaseLogger.m in Sources */,
-				925292B515C35CAB00C8CD9E /* DDASLLogger.m in Sources */,
-				925292B715C35CAB00C8CD9E /* DDFileLogger.m in Sources */,
-				925292B915C35CAB00C8CD9E /* DDLog.m in Sources */,
-				925292BB15C35CAB00C8CD9E /* DDTTYLogger.m in Sources */,
-				925292B115C35C8900C8CD9E /* PSDDFormatter.m in Sources */,
-				925292AD15C359EA00C8CD9E /* Vgmdb.mm in Sources */,
-				925292A715C359C300C8CD9E /* VgmdbTests.mm in Sources */,
-				9254094A15C36BFB0074A280 /* NSString+Convert.mm in Sources */,
-				92E101F915CDB7FB00882A07 /* NSString+Regex.m in Sources */,
-				9289122A15CF198600FBE113 /* hcxselect.cpp in Sources */,
-				924ED36E15E1303D000C504F /* Vgmdb_10_disks.mm in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		925CE81913C3BD6D009D6D94 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				92D2C4D715D05B7100FF5E96 /* RegexKitLite.m in Sources */,
 				920660E113C89845003A3803 /* main.m in Sources */,
 				928F20CF19440C7D0058366D /* CLIColor.m in Sources */,
 				929A4ADA13DA087D00244796 /* DDAbstractDatabaseLogger.m in Sources */,
@@ -1043,9 +778,6 @@
 				92E6EDD013F313230045679E /* MPEGTags.mm in Sources */,
 				92E6EDD113F313230045679E /* Tags.mm in Sources */,
 				92E6EDD213F313230045679E /* NumberToTimeTransformer.m in Sources */,
-				92E6EDD313F313230045679E /* DisplayController.m in Sources */,
-				92E6EDD413F313230045679E /* Utility.m in Sources */,
-				92E6EDD613F313230045679E /* VgmdbController.m in Sources */,
 				92E6EE3213F35FD50045679E /* QuickLookTableView.m in Sources */,
 				9239573013F43EB100A80074 /* CCTColorLabelMenuItemView.m in Sources */,
 				923B846413F4B7A800524BFA /* BHFinderLabelColours.m in Sources */,
@@ -1053,27 +785,12 @@
 				921FBBEC140C682100D1CBE8 /* ArrayDefaultsPreferencesViewController.m in Sources */,
 				928F20D019440C7D0058366D /* DDASLLogCapture.m in Sources */,
 				92DBDEAD14AAB99A009434DB /* fields.mm in Sources */,
-				92A96F2D15BCD2DC004A320E /* Vgmdb.mm in Sources */,
 				9254094915C367330074A280 /* NSString+Tag.mm in Sources */,
 				92E101F815CDB7FB00882A07 /* NSString+Regex.m in Sources */,
-				9289122815CF195500FBE113 /* hcxselect.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		925CC63E15C37DA700820B4F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 925CE81C13C3BD6D009D6D94 /* Tagger */;
-			targetProxy = 925CC63D15C37DA700820B4F /* PBXContainerItemProxy */;
-		};
-		92963248197749E60098515B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 925CE81C13C3BD6D009D6D94 /* Tagger */;
-			targetProxy = 92963247197749E60098515B /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		925292A215C359C300C8CD9E /* InfoPlist.strings */ = {
@@ -1095,119 +812,10 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		925292A915C359C300C8CD9E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ANALYZER_SECURITY_FLOATLOOPCOUNTER = YES;
-				CLANG_ANALYZER_SECURITY_INSECUREAPI_STRCPY = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COMBINE_HIDPI_IMAGES = YES;
-				COPY_PHASE_STRIP = NO;
-				FRAMEWORK_SEARCH_PATHS = (
-					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
-					"\"$(SRCROOT)/Frameworks\"",
-					"/Library/Frameworks/**",
-				);
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = "VgmdbTests/VgmdbTests-Prefix.pch";
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_VERSION = "";
-				GCC_WARN_UNINITIALIZED_AUTOS = YES;
-				HEADER_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/include/,
-					"$(SRCROOT)/Classes/",
-					"\"$(SRCROOT)/Other Sources/Headers/\"",
-					"\"$(SRCROOT)/Other Sources/RegexKitLite/\"",
-				);
-				INFOPLIST_FILE = "VgmdbTests/VgmdbTests-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/lib/,
-					"$(PROJECT_DIR)/Frameworks",
-					/usr/local/Cellar/taglib/1.9.1/lib,
-				);
-				MACOSX_DEPLOYMENT_TARGET = 10.8;
-				OTHER_CPLUSPLUSFLAGS = (
-					"-I/usr/local/include/taglib",
-					"-L@executable_path/../Resources",
-					"-I/usr/local/include/",
-				);
-				OTHER_LDFLAGS = "-licucore";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
-				WRAPPER_EXTENSION = octest;
-			};
-			name = Debug;
-		};
-		925292AA15C359C300C8CD9E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ANALYZER_SECURITY_FLOATLOOPCOUNTER = YES;
-				CLANG_ANALYZER_SECURITY_INSECUREAPI_STRCPY = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COMBINE_HIDPI_IMAGES = YES;
-				COPY_PHASE_STRIP = YES;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				FRAMEWORK_SEARCH_PATHS = (
-					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
-					"\"$(SRCROOT)/Frameworks\"",
-					"/Library/Frameworks/**",
-				);
-				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = "VgmdbTests/VgmdbTests-Prefix.pch";
-				GCC_VERSION = "";
-				GCC_WARN_UNINITIALIZED_AUTOS = YES;
-				HEADER_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/include/,
-					"$(SRCROOT)/Classes/",
-					"\"$(SRCROOT)/Other Sources/Headers/\"",
-					"\"$(SRCROOT)/Other Sources/RegexKitLite/\"",
-				);
-				INFOPLIST_FILE = "VgmdbTests/VgmdbTests-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/lib/,
-					"$(PROJECT_DIR)/Frameworks",
-					/usr/local/Cellar/taglib/1.9.1/lib,
-				);
-				MACOSX_DEPLOYMENT_TARGET = 10.8;
-				OTHER_CPLUSPLUSFLAGS = (
-					"$(OTHER_CFLAGS)",
-					"-I/usr/local/include/taglib",
-					"-L@executable_path/../Resources",
-					"-I/usr/local/include/",
-				);
-				OTHER_LDFLAGS = "-licucore";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
-				WRAPPER_EXTENSION = octest;
-			};
-			name = Release;
-		};
 		925CE83913C3BD6D009D6D94 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = DEBUG;
 				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
@@ -1215,24 +823,22 @@
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
-				VALID_ARCHS = x86_64;
 			};
 			name = Debug;
 		};
 		925CE83A13C3BD6D009D6D94 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_VERSION = "";
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				SDKROOT = macosx;
-				VALID_ARCHS = x86_64;
 			};
 			name = Release;
 		};
@@ -1240,17 +846,19 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ARCHS = arm64;
 				CLANG_ANALYZER_SECURITY_FLOATLOOPCOUNTER = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = NO;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Frameworks\"",
-					"/Library/Frameworks/**",
-				);
-				GCC_C_LANGUAGE_STANDARD = "compiler-default";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
 				GCC_ENABLE_PASCAL_STRINGS = YES;
@@ -1263,25 +871,24 @@
 				LD_RUNPATH_SEARCH_PATHS = "";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/lib/,
-					/usr/local/Cellar/taglib/1.8/lib,
-					/usr/local/Cellar/taglib/1.9.1/lib,
-					"$(PROJECT_DIR)/Frameworks",
+					/opt/homebrew/opt/taglib/lib,
 				);
 				LLVM_LTO = NO;
-				MACOSX_DEPLOYMENT_TARGET = 10.8;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
 				OTHER_CFLAGS = "";
-				OTHER_CPLUSPLUSFLAGS = "";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
 				"OTHER_CPLUSPLUSFLAGS[arch=*]" = (
-					"-I/usr/local/include/taglib",
-					"-L@executable_path/../Resources",
-					"-I/usr/local/include/",
+					"-I/opt/homebrew/opt/taglib/include",
+					"-I/opt/homebrew/opt/taglib/include/taglib",
 				);
-				OTHER_LDFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-ltag",
+					"-lz",
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
-				VALID_ARCHS = x86_64;
 				WARNING_CFLAGS = "";
 				WRAPPER_EXTENSION = app;
 			};
@@ -1291,18 +898,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ARCHS = arm64;
 				CLANG_ANALYZER_SECURITY_FLOATLOOPCOUNTER = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Frameworks\"",
-					"/Library/Frameworks/**",
-				);
-				GCC_C_LANGUAGE_STANDARD = "compiler-default";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
 				GCC_ENABLE_PASCAL_STRINGS = YES;
 				GCC_FORCE_CPU_SUBTYPE_ALL = NO;
@@ -1314,74 +923,32 @@
 				LD_RUNPATH_SEARCH_PATHS = "";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(SRCROOT)/Frameworks",
-					/usr/local/lib/,
-					/usr/local/Cellar/taglib/1.8/lib,
-					/usr/local/Cellar/taglib/1.9.1/lib,
-					"$(PROJECT_DIR)/Frameworks",
+					/opt/homebrew/opt/taglib/lib,
 				);
 				LLVM_LTO = NO;
-				MACOSX_DEPLOYMENT_TARGET = 10.8;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
 				OTHER_CFLAGS = "";
-				OTHER_CPLUSPLUSFLAGS = "";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
 				"OTHER_CPLUSPLUSFLAGS[arch=*]" = (
-					"-I/usr/local/include/taglib",
-					"-L@executable_path/../Resources",
-					"-I/usr/local/include",
+					"-I/opt/homebrew/opt/taglib/include",
+					"-I/opt/homebrew/opt/taglib/include/taglib",
 				);
-				OTHER_LDFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-ltag",
+					"-lz",
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
-				VALID_ARCHS = x86_64;
 				WARNING_CFLAGS = "";
 				WRAPPER_EXTENSION = app;
-			};
-			name = Release;
-		};
-		9273E64113D6166C002BA3A0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-			};
-			name = Debug;
-		};
-		9273E64213D6166C002BA3A0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-			};
-			name = Release;
-		};
-		9293B85314AF8E55006D96E7 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-			};
-			name = Debug;
-		};
-		9293B85414AF8E55006D96E7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		925292AB15C359C300C8CD9E /* Build configuration list for PBXNativeTarget "VgmdbTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				925292A915C359C300C8CD9E /* Debug */,
-				925292AA15C359C300C8CD9E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		925CE81713C3BD6D009D6D94 /* Build configuration list for PBXProject "Tagger" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1396,24 +963,6 @@
 			buildConfigurations = (
 				925CE83C13C3BD6D009D6D94 /* Debug */,
 				925CE83D13C3BD6D009D6D94 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9273E64313D6166C002BA3A0 /* Build configuration list for PBXAggregateTarget "Documentation" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				9273E64113D6166C002BA3A0 /* Debug */,
-				9273E64213D6166C002BA3A0 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9293B85214AF8E55006D96E7 /* Build configuration list for PBXAggregateTarget "Sparkle" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				9293B85314AF8E55006D96E7 /* Debug */,
-				9293B85414AF8E55006D96E7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
